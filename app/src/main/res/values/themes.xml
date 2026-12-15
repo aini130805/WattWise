@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.WattWise" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary colours -->
+        <item name="colorPrimary">#795180</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Secondary colours -->
+        <item name="colorSecondary">#795180</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Surface and text colours -->
+        <item name="colorSurface">#FAF7FC</item>
+        <item name="colorOnSurface">#382C42</item>
+
+        <!-- Error colour -->
+        <item name="colorError">#A13E53</item>
+
+        <!-- System bars -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Disable automatic forced dark mode -->
+        <item name="android:forceDarkAllowed">false</item>
+
+    </style>
+
+    <style name="Theme.WattWise" parent="Base.Theme.WattWise" />
+
+</resources>
